@@ -1,0 +1,2 @@
+# learned from 623 ratings on 2026-12-13 18:57; use with  match --learned
+ncc 3 edge 1.5 tone 1 shape 2.55 contrast 1.25
