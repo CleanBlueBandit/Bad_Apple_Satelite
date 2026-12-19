@@ -115,4 +115,8 @@ output/
 
 ## Imagery
 
-Imagery comes from Copernicus Sentinel-2 (ESA), via the Copernicus Data Space Ecosystem, Element 84 Earth Search and Microsoft Planetary Computer, and from Landsat 8/9 (USGS/NASA), via Microsoft Planetary Computer.
+Imagery comes from Copernicus Sentinel-2 (ESA), via the Copernicus Data Space Ecosystem, Element 84 Earth Search and Microsoft Planetary Computer, and from Landsat 8/9 (USGS/NASA), via Microsoft Planetary Computer. I couldn't upload the full scraped images here (Because its 45 gb) so I guess you will have to scrape again from the start if you want to render one yourself.
+
+## Contribution
+
+Any contribution is more than welcome from my end. I even went out of my way to write detailed comments on code to make your contributions easier. With one small request - I don't mind you using AI to code, if you review your code before you make a pull request and you have at least some coding experience to tell when AI is writing bullshit.
