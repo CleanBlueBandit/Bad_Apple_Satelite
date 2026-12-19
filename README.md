@@ -120,3 +120,5 @@ Imagery comes from Copernicus Sentinel-2 (ESA), via the Copernicus Data Space Ec
 ## Contribution
 
 Any contribution is more than welcome from my end. I even went out of my way to write detailed comments on code to make your contributions easier. With one small request - I don't mind you using AI to code, if you review your code before you make a pull request and you have at least some coding experience to tell when AI is writing bullshit.
+
+Oh and if you are a good developer, please take a look at the tuning algorithm, I cant  get it to work well no matter what I do 😭
